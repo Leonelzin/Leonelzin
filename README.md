@@ -85,7 +85,8 @@
 
 <h3>Programming Languages 🗣️</h3>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-  <img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
+
+  <!-- height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"-->
   <img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg">
   <img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
